@@ -28,7 +28,7 @@ const skills = [
 ];
 
 const achievements = [
-  "Solved 1000+ coding problems on LeetCode & CodeChef",
+  "Solved 100+ coding problems on LeetCode & CodeChef",
   "Secured Top 20 in Zinnovatio 3.0 Hackathon (600+ students)",
   "Built 2+ full-stack web applications with modern tech stack",
 ];
